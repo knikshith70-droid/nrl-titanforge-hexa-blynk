@@ -1,0 +1,1363 @@
+
+--- lib/HexaIMU/lib/xtensa-esp32s3/libHexaIMU_static.a ---
+
+HexaIMU.o:
+         U Adafruit_LSM6DS::setGyroRange(gyro_range)
+         U Adafruit_LSM6DS::setAccelRange(accel_range)
+         U Adafruit_LSM6DS::setGyroDataRate(data_rate)
+         U Adafruit_LSM6DS::setAccelDataRate(data_rate)
+         U Adafruit_LSM6DS::getEvent(sensors_event_t*, sensors_event_t*, sensors_event_t*)
+         U Adafruit_LSM6DS::begin_I2C(unsigned char, TwoWire*, int)
+         U Adafruit_LSM6DSOX::Adafruit_LSM6DSOX()
+00000000 T HexaIMU::zeroHeading()
+00000000 T HexaIMU::resetHeading()
+00000000 T HexaIMU::setGyroRange(hexa_gyro_range_t)
+00000000 T HexaIMU::setAccelRange(hexa_accel_range_t)
+00000000 T HexaIMU::read()
+00000000 T HexaIMU::tick(unsigned int)
+00000000 T HexaIMU::begin()
+00000000 T HexaIMU::HexaIMU(HexaIMUConfig const&)
+00000000 T HexaIMU::HexaIMU(HexaIMUConfig const&)
+         U TwoWire::begin(int, int, unsigned int)
+00000000 T HexaIMU::getHeading() const
+00000000 T HexaIMU::getGyroRange() const
+00000000 T HexaIMU::getAccelRange() const
+00000000 T HexaIMU::isHeadingReady() const
+00000000 T HexaIMU::getData() const
+00000000 T HexaIMU::getTemp() const
+00000000 T HexaIMU::isReady() const
+00000000 T HexaIMU::getGyroX() const
+00000000 T HexaIMU::getGyroY() const
+00000000 T HexaIMU::getGyroZ() const
+00000000 T HexaIMU::getAccelX() const
+00000000 T HexaIMU::getAccelY() const
+00000000 T HexaIMU::getAccelZ() const
+         U __adddf3
+         U __divsf3
+         U __extendsfdf2
+         U __muldf3
+         U __truncdfsf2
+         U memcpy
+         U memset
+
+--- lib/HexaLED/lib/xtensa-esp32s3/libHexaLED_static.a ---
+
+HexaLED.o:
+         U Adafruit_NeoPixel::setBrightness(unsigned char)
+         U Adafruit_NeoPixel::setPixelColor(unsigned short, unsigned int)
+         U Adafruit_NeoPixel::show()
+         U Adafruit_NeoPixel::begin()
+         U Adafruit_NeoPixel::clear()
+         U Adafruit_NeoPixel::Adafruit_NeoPixel(unsigned short, short, unsigned short)
+00000000 T HexaLED::statePairing()
+00000000 T HexaLED::stateUnpaired()
+00000000 T HexaLED::stateLoopOverrun()
+00000000 T HexaLED::stateRunningAuto()
+00000000 T HexaLED::stateReconnecting()
+00000000 T HexaLED::stateRunningTeleop()
+00000000 T HexaLED::_set(unsigned char, unsigned char, unsigned char, HexaLED::Pattern, unsigned short)
+00000000 T HexaLED::tick(unsigned int)
+00000000 T HexaLED::begin()
+00000000 T HexaLED::_write(unsigned char, unsigned char, unsigned char)
+00000000 T HexaLED::setOff()
+00000000 T HexaLED::setBlink(unsigned char, unsigned char, unsigned char, unsigned short)
+00000000 T HexaLED::setPulse(unsigned char, unsigned char, unsigned char, unsigned short)
+00000000 T HexaLED::setSolid(unsigned char, unsigned char, unsigned char)
+00000000 T HexaLED::stateIdle()
+00000000 T HexaLED::stateInit()
+00000000 T HexaLED::HexaLED(Adafruit_NeoPixel&, unsigned char)
+00000000 T HexaLED::HexaLED(unsigned char, unsigned char)
+00000000 T HexaLED::HexaLED(Adafruit_NeoPixel&, unsigned char)
+00000000 T HexaLED::HexaLED(unsigned char, unsigned char)
+         U __divsf3
+         U cosf
+         U millis
+
+--- lib/HexaLineArray/lib/xtensa-esp32s3/libHexaLineArray_static.a ---
+
+HexaLineArray.o:
+         U Serial
+00000000 T linePatternName(LinePattern)
+         U Preferences::end()
+         U Preferences::begin(char const*, bool, char const*)
+         U Preferences::isKey(char const*)
+         U Preferences::remove(char const*)
+         U Preferences::getBool(char const*, bool)
+         U Preferences::putBool(char const*, bool)
+         U Preferences::getBytes(char const*, void*, unsigned int)
+         U Preferences::putBytes(char const*, void const*, unsigned int)
+         U Preferences::Preferences()
+         U Preferences::~Preferences()
+00000000 T HexaLineArray::_normalize()
+00000000 B HexaLineArray::s_registry
+00000000 T HexaLineArray::_commitGrey()
+00000000 T HexaLineArray::_commitPair()
+00000000 T HexaLineArray::startCapture(LineRef, unsigned short)
+00000000 T HexaLineArray::_classifyGrey()
+00000000 T HexaLineArray::clearRegistry()
+00000000 T HexaLineArray::_finishCapture()
+00000000 T HexaLineArray::_computePosition(unsigned int)
+00000000 T HexaLineArray::_loadCalibration()
+00000000 T HexaLineArray::_saveCalibration()
+00000000 T HexaLineArray::clearCalibration()
+00000000 D HexaLineArray::s_nvsWritesAllowed
+00000000 T HexaLineArray::tick()
+00000000 T HexaLineArray::begin()
+00000000 B HexaLineArray::s_count
+00000000 T HexaLineArray::tickAll()
+00000000 T HexaLineArray::_register()
+00000000 T HexaLineArray::HexaLineArray(HexaLineArrayConfig const&)
+00000000 T HexaLineArray::HexaLineArray(HexaLineArrayConfig const&)
+         U Print::printf(char const*, ...)
+00000000 T HexaLineArray::channelWeak(unsigned char) const
+00000000 T HexaLineArray::_readChannel(unsigned char) const
+00000000 T HexaLineArray::captureSpread(unsigned char) const
+00000000 T HexaLineArray::captureProgress() const
+00000000 T HexaLineArray::read(unsigned char) const
+00000000 T HexaLineArray::span(unsigned char) const
+00000000 T HexaLineArray::count() const
+00000000 T HexaLineArray::_normOf(unsigned char, unsigned short) const
+00000000 T HexaLineArray::readRaw(unsigned char) const
+00000000 T HexaLineArray::_classify() const
+00000000 T HexaLineArray::channelOk(unsigned char) const
+00000000 T HexaLineArray::greyLevel(unsigned char) const
+         U HWCDC::operator bool() const
+         U analogRead
+         U analogReadResolution
+         U analogSetPinAttenuation
+         U delayMicroseconds
+         U digitalWrite
+         U memcpy
+         U memset
+         U millis
+         U pinMode
+
+--- lib/HexaNRL/lib/xtensa-esp32s3/libHexaNRL_static.a ---
+
+DriveActions.o:
+         U sequential(std::initializer_list<std::shared_ptr<Action> >)
+         U sequential(std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >)
+         U wait_until(std::function<bool ()>)
+         U instant(std::function<void ()>)
+         U sleep_ms(unsigned long)
+00000000 T DriveActions::Builder::driveForMs(unsigned long, int)
+00000000 T DriveActions::Builder::driveInches(float, int)
+00000000 T DriveActions::Builder::waitForHeadingReady()
+00000000 T DriveActions::Builder::turn(float, int)
+00000000 T DriveActions::Builder::build()
+00000000 T DriveActions::Builder::turnTo(float, int)
+00000000 T DriveActions::Builder::sleepMs(unsigned long)
+00000000 T DriveActions::Builder::stopAll()
+00000000 T DriveActions::setTuning(DriveTuning const&)
+         U NRLComms::getHeading()
+         U NRLComms::zeroHeading()
+         U NRLComms::resetDistance()
+         U NRLComms::isHeadingReady()
+         U NRLComms::getDistanceInches()
+         U TankDrive::setRampRate(float)
+         U TankDrive::stop()
+         U TankDrive::drive(float, float)
+00000000 T DriveActions::driveForMs(unsigned long, int) const
+00000000 T DriveActions::_turnAction(float, int, bool) const
+00000000 T DriveActions::driveInches(float, int) const
+00000000 T DriveActions::waitForHeadingReady() const
+00000000 T DriveActions::turn(float, int) const
+00000000 T DriveActions::auto_() const
+00000000 T DriveActions::tuning() const
+00000000 T DriveActions::turnTo(float, int) const
+00000000 T DriveActions::stopAll() const
+00000000 W std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>&&)
+00000000 W std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2> const&)
+00000000 W std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>&&)
+00000000 W std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2> const&)
+00000000 n std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>&&)
+00000000 n std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<float, (__gnu_cxx::_Lock_policy)2> const&)
+00000000 W std::__shared_ptr<unsigned long, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<unsigned long, (__gnu_cxx::_Lock_policy)2> const&)
+00000000 W std::__shared_ptr<unsigned long, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<unsigned long, (__gnu_cxx::_Lock_policy)2> const&)
+00000000 n std::__shared_ptr<unsigned long, (__gnu_cxx::_Lock_policy)2>::__shared_ptr(std::__shared_ptr<unsigned long, (__gnu_cxx::_Lock_policy)2> const&)
+00000000 W std::_Function_base::~_Function_base()
+00000000 W std::_Function_base::~_Function_base()
+00000000 n std::_Function_base::~_Function_base()
+00000000 W std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count(std::__shared_count<(__gnu_cxx::_Lock_policy)2> const&)
+00000000 W std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count(std::__shared_count<(__gnu_cxx::_Lock_policy)2> const&)
+00000000 n std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count(std::__shared_count<(__gnu_cxx::_Lock_policy)2> const&)
+00000000 W std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 W std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 n std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 W std::_Sp_counted_ptr_inplace<bool, std::allocator<bool>, (__gnu_cxx::_Lock_policy)2>::_M_destroy()
+00000000 W std::_Sp_counted_ptr_inplace<bool, std::allocator<bool>, (__gnu_cxx::_Lock_policy)2>::_M_dispose()
+00000000 W std::_Sp_counted_ptr_inplace<bool, std::allocator<bool>, (__gnu_cxx::_Lock_policy)2>::_M_get_deleter(std::type_info const&)
+00000000 W std::_Sp_counted_ptr_inplace<bool, std::allocator<bool>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::_Sp_counted_ptr_inplace<bool, std::allocator<bool>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::_Sp_counted_ptr_inplace<bool, std::allocator<bool>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 n std::_Sp_counted_ptr_inplace<bool, std::allocator<bool>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::_Sp_counted_ptr_inplace<float, std::allocator<float>, (__gnu_cxx::_Lock_policy)2>::_M_destroy()
+00000000 W std::_Sp_counted_ptr_inplace<float, std::allocator<float>, (__gnu_cxx::_Lock_policy)2>::_M_dispose()
+00000000 W std::_Sp_counted_ptr_inplace<float, std::allocator<float>, (__gnu_cxx::_Lock_policy)2>::_M_get_deleter(std::type_info const&)
+00000000 W std::_Sp_counted_ptr_inplace<float, std::allocator<float>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::_Sp_counted_ptr_inplace<float, std::allocator<float>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::_Sp_counted_ptr_inplace<float, std::allocator<float>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 n std::_Sp_counted_ptr_inplace<float, std::allocator<float>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::_Sp_counted_ptr_inplace<unsigned long, std::allocator<unsigned long>, (__gnu_cxx::_Lock_policy)2>::_M_destroy()
+00000000 W std::_Sp_counted_ptr_inplace<unsigned long, std::allocator<unsigned long>, (__gnu_cxx::_Lock_policy)2>::_M_dispose()
+00000000 W std::_Sp_counted_ptr_inplace<unsigned long, std::allocator<unsigned long>, (__gnu_cxx::_Lock_policy)2>::_M_get_deleter(std::type_info const&)
+00000000 W std::_Sp_counted_ptr_inplace<unsigned long, std::allocator<unsigned long>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::_Sp_counted_ptr_inplace<unsigned long, std::allocator<unsigned long>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::_Sp_counted_ptr_inplace<unsigned long, std::allocator<unsigned long>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 n std::_Sp_counted_ptr_inplace<unsigned long, std::allocator<unsigned long>, (__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace()
+00000000 W std::shared_ptr<Action>& std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::emplace_back<std::shared_ptr<Action> >(std::shared_ptr<Action>&&)
+00000000 W void std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::_M_realloc_insert<std::shared_ptr<Action> >(__gnu_cxx::__normal_iterator<std::shared_ptr<Action>*, std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > > >, std::shared_ptr<Action>&&)
+00000000 W std::shared_ptr<float> std::make_shared<float, float>(float&&)
+00000000 W std::shared_ptr<unsigned long> std::make_shared<unsigned long, int>(int&&)
+00000000 V vtable for std::_Sp_counted_ptr_inplace<bool, std::allocator<bool>, (__gnu_cxx::_Lock_policy)2>
+00000000 V vtable for std::_Sp_counted_ptr_inplace<float, std::allocator<float>, (__gnu_cxx::_Lock_policy)2>
+00000000 V vtable for std::_Sp_counted_ptr_inplace<unsigned long, std::allocator<unsigned long>, (__gnu_cxx::_Lock_policy)2>
+00000000 V std::_Sp_make_shared_tag::_S_ti()::__tag
+         U operator delete(void*)
+         U operator delete(void*, unsigned int)
+         U operator new(unsigned int)
+         U __divsf3
+         U __stack_chk_fail
+         U __stack_chk_guard
+         U memcpy
+         U millis
+
+examples__AutoLiveDemo.o:
+00000000 V guard variable for OpModeRegistry::all()::_list
+         U HexaDCMotor::begin()
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+00000000 W AutoLiveDemo::init()
+00000000 W AutoLiveDemo::loop()
+00000000 W AutoLiveDemo::stop()
+00000000 W AutoLiveDemo::start()
+00000000 W AutoLiveDemo::~AutoLiveDemo()
+00000000 W AutoLiveDemo::~AutoLiveDemo()
+00000000 W AutoLiveDemo::~AutoLiveDemo()
+00000000 n AutoLiveDemo::~AutoLiveDemo()
+         U DriveActions::Builder::driveInches(float, int)
+         U DriveActions::Builder::waitForHeadingReady()
+         U DriveActions::Builder::build()
+         U DriveActions::Builder::sleepMs(unsigned long)
+         U DriveActions::Builder::stopAll()
+         U NRLTelemetry::addData(char const*, float)
+         U NRLComms::getHeading()
+         U NRLComms::resetHeading()
+00000000 W NRLOpMode::init()
+00000000 W NRLOpMode::loop()
+00000000 W NRLOpMode::stop()
+00000000 W NRLOpMode::start()
+         U NRLOpMode::runAction(std::shared_ptr<Action>)
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 n NRLOpMode::~NRLOpMode()
+         U TankDrive::setRampRate(float)
+         U TankDrive::stop()
+         U TankDrive::~TankDrive()
+         U DriveActions::auto_() const
+00000000 W std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release()
+00000000 W void std::vector<OpModeEntry, std::allocator<OpModeEntry> >::_M_realloc_insert<OpModeEntry>(__gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > >, OpModeEntry&&)
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 n std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 V vtable for AutoLiveDemo
+00000000 V vtable for NRLOpMode
+00000000 V OpModeRegistry::all()::_list
+00000000 W OpModeRegistrar<AutoLiveDemo>::OpModeRegistrar(char const*, OpModeType, bool, int)::{lambda()#1}::operator()() const
+00000000 W OpModeRegistrar<AutoLiveDemo>::OpModeRegistrar(char const*, OpModeType, bool, int)::{lambda()#1}::_FUN()
+         U operator delete(void*)
+         U operator delete(void*, unsigned int)
+         U operator new(unsigned int)
+         U __cxa_guard_acquire
+         U __cxa_guard_release
+         U atexit
+         U memcpy
+         U memmove
+         U memset
+         U nrl_abi_v1
+
+examples__BasicRobotDemo.o:
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+         U HexaServo::HexaServo(HexaServoConfig const&)
+         U memcpy
+
+examples__ExampleAuto.o:
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+         U TankDrive::~TankDrive()
+
+examples__ExampleTeleOp.o:
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+         U HexaServo::HexaServo(HexaServoConfig const&)
+         U TankDrive::~TankDrive()
+         U memcpy
+
+examples__IMUDemo.o:
+
+examples__MotionDemo.o:
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+
+examples__MotorDemo.o:
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+
+examples__MotorRampDemo.o:
+00000000 V guard variable for OpModeRegistry::all()::_list
+         U HexaDCMotor::begin()
+         U HexaDCMotor::setSpeed(int)
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+         U NRLTelemetry::addData(char const*, float)
+00000000 W MotorRampDemo::init()
+00000000 W MotorRampDemo::loop()
+00000000 W MotorRampDemo::stop()
+00000000 W MotorRampDemo::~MotorRampDemo()
+00000000 W MotorRampDemo::~MotorRampDemo()
+00000000 W MotorRampDemo::~MotorRampDemo()
+00000000 n MotorRampDemo::~MotorRampDemo()
+00000000 W NRLOpMode::init()
+00000000 W NRLOpMode::loop()
+00000000 W NRLOpMode::stop()
+00000000 W NRLOpMode::start()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 n NRLOpMode::~NRLOpMode()
+00000000 W void std::vector<OpModeEntry, std::allocator<OpModeEntry> >::_M_realloc_insert<OpModeEntry>(__gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > >, OpModeEntry&&)
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 n std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 V vtable for MotorRampDemo
+00000000 V vtable for NRLOpMode
+00000000 V OpModeRegistry::all()::_list
+00000000 W OpModeRegistrar<MotorRampDemo>::OpModeRegistrar(char const*, OpModeType, bool, int)::{lambda()#1}::operator()() const
+00000000 W OpModeRegistrar<MotorRampDemo>::OpModeRegistrar(char const*, OpModeType, bool, int)::{lambda()#1}::_FUN()
+         U operator delete(void*)
+         U operator delete(void*, unsigned int)
+         U operator new(unsigned int)
+         U __cxa_guard_acquire
+         U __cxa_guard_release
+         U atexit
+         U memcpy
+         U memmove
+         U memset
+         U nrl_abi_v1
+
+examples__OLEDDemo.o:
+
+examples__OLEDLiveDemo.o:
+         U Wire
+         U Wire1
+00000000 V guard variable for OpModeRegistry::all()::_list
+         U NRLTelemetry::addData(char const*, float)
+00000000 W OLEDLiveDemo::init()
+00000000 W OLEDLiveDemo::loop()
+00000000 W OLEDLiveDemo::OLEDLiveDemo()
+00000000 W OLEDLiveDemo::OLEDLiveDemo()
+00000000 n OLEDLiveDemo::OLEDLiveDemo()
+00000000 W OLEDLiveDemo::~OLEDLiveDemo()
+00000000 W OLEDLiveDemo::~OLEDLiveDemo()
+00000000 W OLEDLiveDemo::~OLEDLiveDemo()
+00000000 n OLEDLiveDemo::~OLEDLiveDemo()
+         U Adafruit_LSM6DS::~Adafruit_LSM6DS()
+         U HexaIMU::read()
+         U HexaIMU::tick(unsigned int)
+         U HexaIMU::begin()
+         U HexaIMU::HexaIMU(HexaIMUConfig const&)
+         U HexaOLED::setTextSize(unsigned char)
+         U HexaOLED::clearDisplay()
+         U HexaOLED::setTextColor(unsigned char)
+         U HexaOLED::begin()
+         U HexaOLED::print(char const*)
+         U HexaOLED::display()
+         U HexaOLED::drawLine(short, short, short, short, unsigned char)
+         U HexaOLED::setCursor(short, short)
+         U HexaOLED::HexaOLED(HexaOLEDConfig const&)
+00000000 W NRLOpMode::init()
+00000000 W NRLOpMode::loop()
+00000000 W NRLOpMode::stop()
+00000000 W NRLOpMode::start()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 n NRLOpMode::~NRLOpMode()
+         U HexaIMU::getHeading() const
+         U HexaIMU::isHeadingReady() const
+         U HexaIMU::getTemp() const
+         U HexaIMU::getGyroZ() const
+         U HexaIMU::getAccelX() const
+         U HexaIMU::getAccelY() const
+         U HexaIMU::getAccelZ() const
+00000000 W void std::vector<OpModeEntry, std::allocator<OpModeEntry> >::_M_realloc_insert<OpModeEntry>(__gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > >, OpModeEntry&&)
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 n std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 V vtable for OLEDLiveDemo
+         U vtable for Adafruit_LSM6DSOX
+00000000 V vtable for NRLOpMode
+00000000 V OpModeRegistry::all()::_list
+00000000 W OpModeRegistrar<OLEDLiveDemo>::OpModeRegistrar(char const*, OpModeType, bool, int)::{lambda()#1}::operator()() const
+00000000 W OpModeRegistrar<OLEDLiveDemo>::OpModeRegistrar(char const*, OpModeType, bool, int)::{lambda()#1}::_FUN()
+         U operator delete(void*)
+         U operator delete(void*, unsigned int)
+         U operator new(unsigned int)
+         U __cxa_guard_acquire
+         U __cxa_guard_release
+         U __extendsfdf2
+         U __muldf3
+         U __stack_chk_fail
+         U __stack_chk_guard
+         U atexit
+         U memcpy
+         U memmove
+         U memset
+         U millis
+         U nrl_abi_v1
+         U snprintf
+
+examples__ServoDemo.o:
+00000000 V guard variable for OpModeRegistry::all()::_list
+         U NRLTelemetry::addData(char const*, float)
+         U HexaServo::setPosition(float)
+         U HexaServo::begin()
+         U HexaServo::HexaServo(HexaServoConfig const&)
+00000000 W NRLOpMode::init()
+00000000 W NRLOpMode::loop()
+00000000 W NRLOpMode::stop()
+00000000 W NRLOpMode::start()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 W NRLOpMode::~NRLOpMode()
+00000000 n NRLOpMode::~NRLOpMode()
+00000000 W ServoDemo::init()
+00000000 W ServoDemo::loop()
+00000000 W ServoDemo::stop()
+00000000 V ServoDemo::_targets
+00000000 W ServoDemo::~ServoDemo()
+00000000 W ServoDemo::~ServoDemo()
+00000000 W ServoDemo::~ServoDemo()
+00000000 n ServoDemo::~ServoDemo()
+00000000 W void std::vector<OpModeEntry, std::allocator<OpModeEntry> >::_M_realloc_insert<OpModeEntry>(__gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > >, OpModeEntry&&)
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 n std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 V vtable for NRLOpMode
+00000000 V vtable for ServoDemo
+00000000 V OpModeRegistry::all()::_list
+00000000 W OpModeRegistrar<ServoDemo>::OpModeRegistrar(char const*, OpModeType, bool, int)::{lambda()#1}::operator()() const
+00000000 W OpModeRegistrar<ServoDemo>::OpModeRegistrar(char const*, OpModeType, bool, int)::{lambda()#1}::_FUN()
+         U operator delete(void*)
+         U operator delete(void*, unsigned int)
+         U operator new(unsigned int)
+         U __cxa_guard_acquire
+         U __cxa_guard_release
+         U atexit
+         U memcpy
+         U memmove
+         U memset
+         U nrl_abi_v1
+
+Gamepad.o:
+         U NRLGamepad::read(float&, float&, float&, float&, unsigned short&)
+         U NRLGamepad::read(float&, float&, float&, float&, unsigned short&, unsigned int&)
+00000000 T Gamepad::ignoreHeldButtons()
+00000000 T Gamepad::reset()
+00000000 T Gamepad::onPress(unsigned short, std::function<void ()>)
+00000000 T Gamepad::_setBind(Gamepad::Binding (&) [8], unsigned short, std::function<void ()>)
+00000000 T Gamepad::snapshot()
+00000000 T Gamepad::onRelease(unsigned short, std::function<void ()>)
+         U NRLComms::isInputStale()
+00000000 T Gamepad::justPressed(unsigned short) const
+00000000 T Gamepad::justReleased(unsigned short) const
+00000000 T Gamepad::leftX() const
+00000000 T Gamepad::leftY() const
+00000000 T Gamepad::rightX() const
+00000000 T Gamepad::rightY() const
+00000000 T Gamepad::pressed(unsigned short) const
+00000000 W std::function<void ()>::operator()() const
+00000000 W std::_Function_base::~_Function_base()
+00000000 W std::_Function_base::~_Function_base()
+00000000 n std::_Function_base::~_Function_base()
+00000000 W std::function<void ()>::swap(std::function<void ()>&)
+00000000 W std::function<void ()>::operator=(std::function<void ()>&&)
+         U std::__throw_bad_function_call()
+         U __stack_chk_fail
+         U __stack_chk_guard
+         U memcpy
+         U memset
+
+HexaPID.o:
+00000000 T HexaPID::setOutputLimits(float, float)
+00000000 T HexaPID::reset()
+00000000 T HexaPID::update(float)
+00000000 T HexaPID::update(float, float)
+00000000 T HexaPID::setGains(float, float, float)
+00000000 T HexaPID::updateDt(float, float)
+00000000 T HexaPID::setConfig(HexaPIDConfig const&)
+00000000 T HexaPID::HexaPID(HexaPIDConfig const&)
+00000000 T HexaPID::HexaPID(HexaPIDConfig const&)
+         U __divsf3
+         U memcpy
+         U micros
+
+LineActions.o:
+         U Serial
+         U sequential(std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >)
+00000000 T lineFaultName(LineFault)
+         U instant(std::function<void ()>)
+         U sleep_ms(unsigned long)
+00000000 T LineActions::countMarks(LineSide, unsigned long, int*)
+00000000 T LineActions::leaveStart()
+00000000 T LineActions::searchLine()
+00000000 T LineActions::_routeLeave(unsigned char)
+00000000 T LineActions::_routeUTurn()
+00000000 T LineActions::driveInches(float)
+00000000 T LineActions::followToBox()
+00000000 T LineActions::followToEnd()
+00000000 T LineActions::followUntil(std::function<bool ()>)
+00000000 T LineActions::retraceHome()
+00000000 T LineActions::_routeArrive(bool)
+00000000 T LineActions::followToGrey()
+00000000 T LineActions::followToJunction(LineSide, std::function<int ()>)
+00000000 T LineActions::followToJunction(LineSide, int)
+00000000 T LineActions::left()
+00000000 T LineActions::park(long)
+00000000 T LineActions::park()
+00000000 T LineActions::stop()
+00000000 T LineActions::auto_()
+00000000 T LineActions::right()
+00000000 T LineActions::uTurn()
+00000000 T LineActions::Builder::countMarks(LineSide, unsigned long, int*)
+00000000 T LineActions::Builder::leaveStart()
+00000000 T LineActions::Builder::searchLine()
+00000000 T LineActions::Builder::driveInches(float)
+00000000 T LineActions::Builder::followToBox()
+00000000 T LineActions::Builder::followToEnd()
+00000000 T LineActions::Builder::followUntil(std::function<bool ()>)
+00000000 T LineActions::Builder::retraceHome()
+00000000 T LineActions::Builder::followToGrey()
+00000000 T LineActions::Builder::followToJunction(LineSide, std::function<int ()>)
+00000000 T LineActions::Builder::followToJunction(LineSide, int)
+00000000 T LineActions::Builder::_add(std::shared_ptr<Action>)
+00000000 T LineActions::Builder::left()
+00000000 T LineActions::Builder::park(long)
+00000000 T LineActions::Builder::park()
+00000000 T LineActions::Builder::stop()
+00000000 T LineActions::Builder::then(std::shared_ptr<Action>)
+00000000 T LineActions::Builder::build()
+00000000 T LineActions::Builder::right()
+00000000 T LineActions::Builder::uTurn()
+00000000 T LineActions::Builder::sleepMs(unsigned long)
+00000000 T LineActions::Builder::leaveBox()
+00000000 T LineActions::Builder::markHere(int*)
+00000000 T LineActions::Builder::straight()
+00000000 T LineActions::Builder::followFor(unsigned long)
+00000000 T LineActions::Builder::retraceTo(int const*)
+00000000 T LineActions::leaveBox()
+00000000 T LineActions::markHere(int*)
+00000000 T LineActions::straight()
+00000000 T LineActions::_gridMark()
+00000000 T LineActions::_setFault(LineFault)
+00000000 T LineActions::followFor(unsigned long)
+00000000 T LineActions::retraceTo(int const*)
+00000000 T LineActions::setTuning(LineTuning const&)
+         U Print::printf(char const*, ...)
+         U HexaPID::reset()
+         U HexaPID::update(float)
+         U HexaPID::setConfig(HexaPIDConfig const&)
+         U NRLComms::getHeadingFree()
+         U NRLComms::isHeadingReady()
+         U TankDrive::setRampRate(float)
+         U TankDrive::stop()
+         U TankDrive::drive(float, float)
+00000000 T LineActions::_gridAngle() const
+00000000 T LineActions::_gridReady() const
+00000000 T LineActions::gridHeading() const
+00000000 T LineActions::_routeBlocked(unsigned char) const
+00000000 T LineActions::_routeMatches() const
+00000000 T LineActions::_gridOff() const
+         U DriveActions::driveInches(float, int) const
+         U HexaLineArray::read(unsigned char) const
+         U HWCDC::operator bool() const
+00000000 W std::__shared_ptr<Action, (__gnu_cxx::_Lock_policy)2>::reset()
+00000000 W std::__shared_ptr<Action, (__gnu_cxx::_Lock_policy)2>::operator=(std::__shared_ptr<Action, (__gnu_cxx::_Lock_policy)2>&&)
+00000000 W std::_Function_base::~_Function_base()
+00000000 W std::_Function_base::~_Function_base()
+00000000 n std::_Function_base::~_Function_base()
+00000000 W std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 W std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 n std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 W void std::vector<LineActions::RouteJunction, std::allocator<LineActions::RouteJunction> >::_M_realloc_insert<LineActions::RouteJunction>(__gnu_cxx::__normal_iterator<LineActions::RouteJunction*, std::vector<LineActions::RouteJunction, std::allocator<LineActions::RouteJunction> > >, LineActions::RouteJunction&&)
+00000000 W std::shared_ptr<Action>& std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::emplace_back<std::shared_ptr<Action> >(std::shared_ptr<Action>&&)
+00000000 W void std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::_M_realloc_insert<std::shared_ptr<Action> >(__gnu_cxx::__normal_iterator<std::shared_ptr<Action>*, std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > > >, std::shared_ptr<Action>&&)
+00000000 W std::function<bool ()>::swap(std::function<bool ()>&)
+00000000 W std::function<int ()>::swap(std::function<int ()>&)
+00000000 W std::enable_if<std::__and_<std::__not_<std::__is_tuple_like<std::_Any_data> >, std::is_move_constructible<std::_Any_data>, std::is_move_assignable<std::_Any_data> >::value, void>::type std::swap<std::_Any_data>(std::_Any_data&, std::_Any_data&)
+00000000 V std::_Sp_make_shared_tag::_S_ti()::__tag
+         U operator delete(void*)
+         U operator delete(void*, unsigned int)
+         U operator new(unsigned int)
+         U __divsf3
+         U __stack_chk_fail
+         U __stack_chk_guard
+         U memcpy
+         U memmove
+         U millis
+         U roundf
+
+MatchStateMachine.o:
+00000000 T MatchStateMachine::toEnd()
+00000000 T MatchStateMachine::toIdle()
+00000000 T MatchStateMachine::toInit(MatchPhase)
+00000000 T MatchStateMachine::toRunning()
+00000000 T MatchStateMachine::phase() const
+00000000 T MatchStateMachine::state() const
+00000000 T MatchStateMachine::isAuto() const
+00000000 T MatchStateMachine::isIdle() const
+00000000 T MatchStateMachine::isInit() const
+00000000 T MatchStateMachine::stateId() const
+00000000 T MatchStateMachine::isTeleop() const
+00000000 T MatchStateMachine::isRunning() const
+
+NRLAction.o:
+00000000 T sequential(std::initializer_list<std::shared_ptr<Action> >)
+00000000 T sequential(std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >)
+00000000 T wait_until(std::function<bool ()>)
+00000000 T repeat(std::shared_ptr<Action>)
+00000000 T instant(std::function<void ()>)
+00000000 T parallel(std::initializer_list<std::shared_ptr<Action> >)
+00000000 T sleep_ms(unsigned long)
+00000000 T Action::reset()
+00000000 W std::_Vector_base<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::_Vector_base(std::_Vector_base<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >&&)
+00000000 W std::_Vector_base<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::_Vector_base(std::_Vector_base<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >&&)
+00000000 n std::_Vector_base<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::_Vector_base(std::_Vector_base<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >&&)
+00000000 W std::_Function_base::~_Function_base()
+00000000 W std::_Function_base::~_Function_base()
+00000000 n std::_Function_base::~_Function_base()
+00000000 W std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 W std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 n std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count()
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 n std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::~vector()
+00000000 W std::__fill_bvector(unsigned long*, unsigned int, unsigned int, bool)
+         U std::__throw_bad_alloc()
+         U std::__throw_bad_function_call()
+00000000 W std::enable_if<std::__and_<std::__not_<std::__is_tuple_like<std::_Any_data> >, std::is_move_constructible<std::_Any_data>, std::is_move_assignable<std::_Any_data> >::value, void>::type std::swap<std::_Any_data>(std::_Any_data&, std::_Any_data&)
+00000000 V vtable for Action
+00000000 V std::_Sp_make_shared_tag::_S_ti()::__tag
+         U operator delete(void*)
+         U operator delete(void*, unsigned int)
+         U operator new(unsigned int)
+         U __cxa_pure_virtual
+         U __stack_chk_fail
+         U __stack_chk_guard
+         U memset
+         U millis
+
+NRLComms.o:
+         U ESP
+         U Serial
+         U WiFi
+         U Wire
+00000000 V guard variable for OpModeRegistry::all()::_list
+         U NRLGamepad::clearIfNoPacketSince(unsigned int)
+00000000 D NRLGamepad::mux
+         U NRLGamepad::clear()
+00000000 B NRLGamepad::leftX
+00000000 B NRLGamepad::leftY
+00000000 B NRLGamepad::rightX
+00000000 B NRLGamepad::rightY
+         U NRLGamepad::update(float, float, float, float, unsigned short)
+00000000 B NRLGamepad::buttons
+00000000 B NRLGamepad::packetSeq
+         U HexaDCMotor::clearRegistry()
+         U HexaDCMotor::stop()
+         U HexaDCMotor::begin()
+         U HexaDCMotor::setSpeed(int)
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+         U Preferences::end()
+         U Preferences::begin(char const*, bool, char const*)
+         U Preferences::remove(char const*)
+         U Preferences::getBytes(char const*, void*, unsigned int)
+         U Preferences::getUChar(char const*, unsigned char)
+         U Preferences::putBytes(char const*, void const*, unsigned int)
+         U Preferences::putUChar(char const*, unsigned char)
+         U Preferences::Preferences()
+         U Preferences::~Preferences()
+         U WiFiSTAClass::disconnect(bool, bool)
+         U WiFiSTAClass::macAddress()
+         U HexaLineArray::startCapture(LineRef, unsigned short)
+         U HexaLineArray::clearRegistry()
+         U HexaLineArray::clearCalibration()
+         U HexaLineArray::tick()
+         U HexaLineArray::begin()
+         U HexaLineArray::HexaLineArray(HexaLineArrayConfig const&)
+00000000 W OpModeRegistry::all()
+         U Adafruit_LSM6DS::setGyroRange(gyro_range)
+         U Adafruit_LSM6DS::setAccelRange(accel_range)
+         U Adafruit_LSM6DS::setGyroDataRate(data_rate)
+         U Adafruit_LSM6DS::setAccelDataRate(data_rate)
+         U Adafruit_LSM6DS::getEvent(sensors_event_t*, sensors_event_t*, sensors_event_t*)
+         U Adafruit_LSM6DS::begin_I2C(unsigned char, TwoWire*, int)
+         U Adafruit_LSM6DS::~Adafruit_LSM6DS()
+         U WiFiGenericClass::mode(wifi_mode_t)
+         U WiFiGenericClass::setSleep(bool)
+         U Adafruit_LSM6DSOX::Adafruit_LSM6DSOX()
+         U Print::print(char const*)
+         U Print::print(double, int)
+         U Print::print(unsigned char, int)
+         U Print::print(int, int)
+         U Print::print(unsigned int, int)
+         U Print::printf(char const*, ...)
+         U Print::println(char const*)
+         U Print::println(String const&)
+         U NRLSys::ready()
+         U String::~String()
+         U TwoWire::setTimeOut(unsigned short)
+         U TwoWire::requestFrom(unsigned char, unsigned char)
+         U TwoWire::endTransmission(bool)
+         U TwoWire::endTransmission()
+         U TwoWire::beginTransmission(unsigned char)
+         U TwoWire::end()
+         U TwoWire::read()
+         U TwoWire::begin(int, int, unsigned int)
+         U TwoWire::write(unsigned char)
+         U EspClass::getFreeHeap()
+00000000 B NRLComms::_pairState
+00000000 B NRLComms::_peerAdded
+00000000 T NRLComms::getHeading()
+00000000 T NRLComms::isUnpaired()
+00000000 T NRLComms::sendStatus(unsigned char, unsigned char)
+00000000 T NRLComms::teamNumber()
+00000000 B NRLComms::_candidates
+00000000 T NRLComms::_isValidMAC(unsigned char const*)
+00000000 B NRLComms::_lastCtrlMs
+00000000 T NRLComms::_removePeer(unsigned char const*)
+00000000 B NRLComms::_teamNumber
+00000000 T NRLComms::selectedIdx()
+00000000 T NRLComms::tickHeading()
+00000000 T NRLComms::tickPairing()
+00000000 T NRLComms::zeroHeading()
+00000000 D NRLComms::_baseChannel
+00000000 B NRLComms::_reconnStart
+00000000 B NRLComms::_selectedIdx
+00000000 T NRLComms::dropoutCount()
+00000000 T NRLComms::isInputStale()
+00000000 T NRLComms::resetHeading()
+00000000 T NRLComms::selectedCode()
+00000000 T NRLComms::sendIMUState()
+00000000 T NRLComms::tickCalibIMU()
+00000000 T NRLComms::_applyChannel(unsigned char, bool)
+00000000 T NRLComms::_becomePaired(unsigned char const*)
+00000000 R NRLComms::_broadcastMAC
+00000000 B NRLComms::_chanReqValue
+00000000 B NRLComms::_pairAdvStart
+00000000 B NRLComms::_pairSelStart
+00000000 T NRLComms::cancelPairing()
+00000000 B NRLComms::controllerMAC
+00000000 T NRLComms::resetDistance()
+00000000 T NRLComms::sendAdvertise()
+00000000 T NRLComms::sendLineState()
+00000000 T NRLComms::tickCalibLine()
+00000000 T NRLComms::_clearSavedMAC()
+00000000 T NRLComms::candidateCount()
+00000000 T NRLComms::cycleCandidate()
+00000000 T NRLComms::getHeadingFree()
+00000000 T NRLComms::isHeadingReady()
+00000000 T NRLComms::isReconnecting()
+00000000 T NRLComms::resetLinkStats()
+00000000 T NRLComms::sendMotorState()
+00000000 T NRLComms::sendServoState()
+00000000 T NRLComms::_addUnicastPeer(unsigned char const*)
+00000000 T NRLComms::_becomeScanning()
+00000000 B NRLComms::_candidateCount
+00000000 B NRLComms::_chanReqPending
+00000000 T NRLComms::acceptCandidate()
+00000000 T NRLComms::isPairSelecting()
+00000000 T NRLComms::longestSilentMs()
+00000000 T NRLComms::_sendAdvertiseTo(unsigned char const*)
+00000000 T NRLComms::releaseCalibLine()
+00000000 T NRLComms::_addBroadcastPeer()
+00000000 T NRLComms::getDistanceInches()
+00000000 T NRLComms::isPairAdvertising()
+00000000 T NRLComms::releaseCalibMotors()
+00000000 T NRLComms::releaseCalibServos()
+00000000 T NRLComms::sendTelemetryBatch(NRLComms::TelemetryItem const*, unsigned char)
+00000000 T NRLComms::tickCalibServoMotor()
+00000000 T NRLComms::enterPairAdvertising()
+00000000 T NRLComms::_persistChannelIfChanged()
+00000000 T NRLComms::begin(int, char const*, unsigned char)
+00000000 T NRLComms::channel()
+00000000 D NRLComms::_channel
+00000000 T NRLComms::_saveMAC()
+00000000 T NRLComms::isPaired()
+00000000 T NRLComms::teamName()
+00000000 D NRLComms::_teamName
+00000000 T NRLComms::onReceive(unsigned char const*, unsigned char const*, int)
+00000000 T NRLComms::qcCommsOk()
+         U HexaPower::getBatteryVoltage()
+         U HexaServo::setPosition(float)
+         U HexaServo::clearRegistry()
+         U HexaServo::begin()
+         U HexaServo::detach()
+         U HexaServo::HexaServo(HexaServoConfig const&)
+         U NRLRunner::onCommand(unsigned char, unsigned char)
+         U HexaDCMotor::getSpeed() const
+         U HexaLineArray::captureSpread(unsigned char) const
+         U HexaLineArray::captureProgress() const
+         U HexaLineArray::read(unsigned char) const
+         U HexaLineArray::span(unsigned char) const
+         U HexaLineArray::readRaw(unsigned char) const
+         U MatchStateMachine::isIdle() const
+         U MatchStateMachine::isRunning() const
+         U HWCDC::operator bool() const
+         U HexaServo::getPosition() const
+         U vtable for Adafruit_LSM6DSOX
+00000000 V OpModeRegistry::all()::_list
+00000000 V NRLRunner::instance()::_inst
+         U operator delete(void*)
+         U __adddf3
+         U __cxa_guard_acquire
+         U __cxa_guard_release
+         U __divsf3
+         U __extendsfdf2
+         U __muldf3
+         U __stack_chk_fail
+         U __stack_chk_guard
+00000000 t __tcf_0
+         U __truncdfsf2
+         U atexit
+         U delayMicroseconds
+         U digitalRead
+         U digitalWrite
+         U esp_now_add_peer
+         U esp_now_del_peer
+         U esp_now_init
+         U esp_now_is_peer_exist
+         U esp_now_register_recv_cb
+         U esp_now_send
+         U esp_wifi_get_max_tx_power
+         U esp_wifi_set_channel
+         U esp_wifi_set_max_tx_power
+         U memcmp
+         U memcpy
+         U memset
+         U micros
+         U millis
+         U pinMode
+         U power
+         U sqrtf
+         U strncpy
+
+NRLGamepad.o:
+00000000 T NRLGamepad::clearIfNoPacketSince(unsigned int)
+         U NRLGamepad::mux
+00000000 T NRLGamepad::read(float&, float&, float&, float&, unsigned short&)
+00000000 T NRLGamepad::read(float&, float&, float&, float&, unsigned short&, unsigned int&)
+00000000 T NRLGamepad::clear()
+         U NRLGamepad::leftX
+         U NRLGamepad::leftY
+         U NRLGamepad::rightX
+         U NRLGamepad::rightY
+00000000 T NRLGamepad::update(float, float, float, float, unsigned short)
+         U NRLGamepad::buttons
+00000000 T NRLGamepad::pressed(unsigned short)
+         U NRLGamepad::packetSeq
+         U vPortExitCritical
+         U xPortEnterCriticalTimeout
+
+NRLOpMode.o:
+         U Serial
+         U NRLTelemetry::_autoFlush()
+         U HexaLineArray::tickAll()
+         U Print::println(char const*)
+         U NRLComms::sendStatus(unsigned char, unsigned char)
+         U NRLComms::tickHeading()
+         U NRLComms::tickPairing()
+00000000 T NRLOpMode::runBlocking(std::shared_ptr<Action>)
+00000000 T NRLOpMode::_bindStopFlag(bool volatile*)
+00000000 T NRLOpMode::cancelActions()
+00000000 T NRLOpMode::_advanceAction()
+00000000 T NRLOpMode::_warnQueueFull()
+00000000 T NRLOpMode::_setAutoDeadline(unsigned int)
+00000000 T NRLOpMode::runAction(std::shared_ptr<Action>)
+         U NRLRunner::updateLinkPause()
+         U TankDrive::tickAll()
+         U MatchStateMachine::stateId() const
+00000000 T NRLOpMode::isActionRunning() const
+         U NRLRunner::runTimeUp() const
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::_M_check_len(unsigned int, char const*) const
+00000000 W void std::_Destroy_aux<false>::__destroy<std::shared_ptr<Action>*>(std::shared_ptr<Action>*, std::shared_ptr<Action>*)
+00000000 W std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release()
+00000000 W std::shared_ptr<Action>& std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::emplace_back<std::shared_ptr<Action> >(std::shared_ptr<Action>&&)
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::_M_default_append(unsigned int)
+00000000 W std::vector<std::shared_ptr<Action>, std::allocator<std::shared_ptr<Action> > >::clear()
+         U std::__throw_bad_alloc()
+         U std::__throw_length_error(char const*)
+00000000 V NRLRunner::instance()::_inst
+         U operator delete(void*)
+         U operator new(unsigned int)
+         U millis
+00000000 T nrl_abi_v1
+         U vTaskDelay
+
+NRLPublic.o:
+00000000 T nrl_tick()
+00000000 T nrl_begin(int, char const*, int)
+         U NRLRunner::tick()
+         U NRLRunner::begin(int, char const*, unsigned char)
+00000000 V NRLRunner::instance()::_inst
+
+NRLRunner.o:
+         U Serial
+         U Serial1
+         U WiFi
+         U Wire
+         U nrlBootCount()
+         U nrlLastResetReasonName()
+         U nrlLastResetReasonShort()
+         U nrlPrintBootDiagnostics()
+         U tone(unsigned char, unsigned int, unsigned long)
+         U noTone(unsigned char)
+00000000 V guard variable for OpModeRegistry::all()::_list
+         U HexaDCMotor::clearRegistry()
+         U HexaDCMotor::stop()
+         U HexaDCMotor::begin()
+         U HexaDCMotor::stopAll()
+         U HexaDCMotor::setSpeed(int)
+         U HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+         U NRLTelemetry::_autoFlush()
+         U NRLTelemetry::_clear()
+         U WiFiSTAClass::macAddress()
+         U HexaLineArray::clearRegistry()
+         U HexaLineArray::s_nvsWritesAllowed
+         U HexaLineArray::tickAll()
+         U HardwareSerial::end()
+         U HardwareSerial::read()
+         U HardwareSerial::begin(unsigned long, unsigned int, signed char, signed char, bool, unsigned long, unsigned char)
+         U HardwareSerial::flush()
+         U HardwareSerial::write(unsigned char const*, unsigned int)
+         U HardwareSerial::available()
+00000000 W OpModeRegistry::all()
+         U Adafruit_LSM6DS::~Adafruit_LSM6DS()
+         U MatchStateMachine::toIdle()
+         U MatchStateMachine::toInit(MatchPhase)
+         U MatchStateMachine::toRunning()
+         U HWCDC::available()
+         U Print::print(char const*)
+         U Print::print(char)
+         U Print::print(double, int)
+         U Print::print(unsigned char, int)
+         U Print::print(unsigned int, int)
+         U Print::print(unsigned long, int)
+         U Print::printf(char const*, ...)
+         U Print::println(char const*)
+         U Print::println(String const&)
+         U Print::println(unsigned int, int)
+         U Print::println()
+         U NRLSys::code(NRLSys::State)
+         U NRLSys::init()
+         U NRLSys::ready()
+         U NRLSys::state()
+         U NRLSys::commit(unsigned char const*, unsigned int)
+         U NRLSys::boardId(unsigned char*)
+         U Stream::readStringUntil(char)
+         U String::trim()
+         U String::concat(char)
+         U String::String(char const*)
+         U String::~String()
+         U String::operator[](unsigned int)
+         U Gamepad::ignoreHeldButtons()
+         U Gamepad::reset()
+         U Gamepad::snapshot()
+         U HexaIMU::read()
+         U HexaIMU::tick(unsigned int)
+         U HexaIMU::begin()
+         U HexaIMU::HexaIMU(HexaIMUConfig const&)
+         U HexaLED::statePairing()
+         U HexaLED::stateUnpaired()
+         U HexaLED::stateLoopOverrun()
+         U HexaLED::stateRunningAuto()
+         U HexaLED::stateReconnecting()
+         U HexaLED::stateRunningTeleop()
+         U HexaLED::tick(unsigned int)
+         U HexaLED::setOff()
+         U HexaLED::setSolid(unsigned char, unsigned char, unsigned char)
+         U HexaLED::stateIdle()
+         U HexaLED::stateInit()
+         U TwoWire::requestFrom(int, int)
+         U TwoWire::endTransmission(bool)
+         U TwoWire::endTransmission()
+         U TwoWire::beginTransmission(unsigned char)
+         U TwoWire::read()
+         U TwoWire::begin(int, int, unsigned int)
+         U TwoWire::write(unsigned char)
+         U TwoWire::available()
+         U HexaOLED::drawCircle(short, short, short, unsigned char)
+         U HexaOLED::fillCircle(short, short, short, unsigned char)
+         U HexaOLED::setTextSize(unsigned char)
+         U HexaOLED::clearDisplay()
+         U HexaOLED::setTextColor(unsigned char)
+         U HexaOLED::tickRecovery(unsigned int)
+         U HexaOLED::print(char const*)
+         U HexaOLED::print(int)
+         U HexaOLED::display()
+         U HexaOLED::drawLine(short, short, short, short, unsigned char)
+         U HexaOLED::fillRect(short, short, short, short, unsigned char)
+         U HexaOLED::setCursor(short, short)
+         U NRLComms::isUnpaired()
+         U NRLComms::sendStatus(unsigned char, unsigned char)
+         U NRLComms::teamNumber()
+         U NRLComms::selectedIdx()
+         U NRLComms::tickHeading()
+         U NRLComms::tickPairing()
+         U NRLComms::dropoutCount()
+         U NRLComms::isInputStale()
+         U NRLComms::selectedCode()
+         U NRLComms::tickCalibIMU()
+         U NRLComms::cancelPairing()
+         U NRLComms::sendAdvertise()
+         U NRLComms::tickCalibLine()
+         U NRLComms::candidateCount()
+         U NRLComms::cycleCandidate()
+         U NRLComms::isReconnecting()
+         U NRLComms::resetLinkStats()
+         U NRLComms::acceptCandidate()
+         U NRLComms::isPairSelecting()
+         U NRLComms::longestSilentMs()
+         U NRLComms::releaseCalibLine()
+         U NRLComms::isPairAdvertising()
+         U NRLComms::releaseCalibMotors()
+         U NRLComms::releaseCalibServos()
+         U NRLComms::tickCalibServoMotor()
+         U NRLComms::enterPairAdvertising()
+         U NRLComms::begin(int, char const*, unsigned char)
+         U NRLComms::channel()
+         U NRLComms::isPaired()
+         U NRLComms::teamName()
+         U NRLComms::qcCommsOk()
+         U HexaPower::getMainCurrent()
+         U HexaPower::getMotorCurrent()
+         U HexaPower::getServoCurrent()
+         U HexaPower::getBatteryVoltage()
+         U HexaPower::readChannelVoltage(unsigned char)
+         U HexaPower::read()
+         U HexaServo::setPosition(float)
+         U HexaServo::clearRegistry()
+         U HexaServo::begin()
+         U HexaServo::attach()
+         U HexaServo::tickAll(unsigned int)
+         U HexaServo::detachAll()
+         U HexaServo::HexaServo(HexaServoConfig const&)
+         U NRLOpMode::_bindStopFlag(bool volatile*)
+         U NRLOpMode::_advanceAction()
+         U NRLOpMode::_setAutoDeadline(unsigned int)
+00000000 T NRLRunner::stopOpMode()
+00000000 T NRLRunner::startOpMode(unsigned char)
+00000000 T NRLRunner::updateLinkPause()
+00000000 T NRLRunner::tick()
+00000000 T NRLRunner::begin(int, char const*, unsigned char)
+00000000 T NRLRunner::onCommand(unsigned char, unsigned char)
+         U TankDrive::clearRegistry()
+         U TankDrive::stopAll()
+         U TankDrive::tickAll()
+         U MatchStateMachine::isAuto() const
+         U MatchStateMachine::isIdle() const
+         U MatchStateMachine::isInit() const
+         U MatchStateMachine::stateId() const
+         U MatchStateMachine::isTeleop() const
+         U MatchStateMachine::isRunning() const
+         U HWCDC::operator bool() const
+         U String::startsWith(String const&) const
+         U String::toInt() const
+         U String::equals(char const*) const
+00000000 W String::length() const
+         U String::substring(unsigned int, unsigned int) const
+         U HexaIMU::getHeading() const
+         U HexaIMU::getGyroX() const
+         U HexaIMU::getGyroY() const
+         U HexaIMU::getGyroZ() const
+         U HexaIMU::getAccelX() const
+         U HexaIMU::getAccelY() const
+         U HexaIMU::getAccelZ() const
+         U HexaOLED::isReady() const
+         U HexaServo::isReady() const
+00000000 T NRLRunner::runTimeUp() const
+00000000 W OpModeEntry* std::__copy_move<true, true, std::random_access_iterator_tag>::__copy_m<OpModeEntry>(OpModeEntry const*, OpModeEntry const*, OpModeEntry*)
+00000000 W OpModeEntry* std::__copy_move_backward<true, true, std::random_access_iterator_tag>::__copy_move_b<OpModeEntry>(OpModeEntry const*, OpModeEntry const*, OpModeEntry*)
+00000000 W __gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > > std::_V2::__rotate<__gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > > >(__gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > >, __gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > >, __gnu_cxx::__normal_iterator<OpModeEntry*, std::vector<OpModeEntry, std::allocator<OpModeEntry> > >, std::random_access_iterator_tag)
+00000000 W std::enable_if<std::__and_<std::__not_<std::__is_tuple_like<OpModeEntry> >, std::is_move_constructible<OpModeEntry>, std::is_move_assignable<OpModeEntry> >::value, void>::type std::swap<OpModeEntry>(OpModeEntry&, OpModeEntry&)
+         U std::nothrow
+         U vtable for Adafruit_LSM6DSOX
+00000000 V OpModeRegistry::all()::_list
+00000000 V NRLRunner::instance()::_inst
+         U operator delete(void*)
+         U operator delete(void*, std::nothrow_t const&)
+         U operator new(unsigned int, std::nothrow_t const&)
+         U __cxa_guard_acquire
+         U __cxa_guard_release
+         U __extendsfdf2
+         U __stack_chk_fail
+         U __stack_chk_guard
+00000000 t __tcf_0
+         U atexit
+         U botLed
+         U botOled
+         U delay
+         U digitalRead
+         U digitalWrite
+         U esp_wifi_set_channel
+         U gamepad1
+         U ledcAttachPin
+         U ledcDetachPin
+         U ledcSetup
+         U ledcWrite
+         U memcpy
+         U memmove
+         U millis
+         U pinMode
+         U power
+         U snprintf
+         U strcmp
+         U strlen
+         U userLed
+         U xTaskDelayUntil
+         U xTaskGetTickCount
+
+NRLSys.o:
+         U Serial
+         U Preferences::end()
+         U Preferences::begin(char const*, bool, char const*)
+         U Preferences::getBytes(char const*, void*, unsigned int)
+         U Preferences::putBytes(char const*, void const*, unsigned int)
+         U Preferences::Preferences()
+         U Preferences::~Preferences()
+         U Print::print(char const*)
+         U Print::println(char const*)
+00000000 T NRLSys::code(NRLSys::State)
+00000000 T NRLSys::init()
+00000000 T NRLSys::ready()
+00000000 T NRLSys::state()
+00000000 T NRLSys::commit(unsigned char const*, unsigned int)
+00000000 T NRLSys::boardId(unsigned char*)
+         U __stack_chk_fail
+         U __stack_chk_guard
+         U esp_efuse_mac_get_default
+         U mbedtls_ecdsa_free
+         U mbedtls_ecdsa_init
+         U mbedtls_ecdsa_read_signature
+         U mbedtls_ecp_check_pubkey
+         U mbedtls_ecp_group_load
+         U mbedtls_ecp_point_read_binary
+         U mbedtls_sha256_ret
+         U memcmp
+         U memcpy
+         U memset
+
+NRLTelemetry.o:
+00000000 T NRLTelemetry::_autoFlush()
+00000000 T NRLTelemetry::_findOrAlloc(char const*)
+00000000 T NRLTelemetry::_sendPending()
+00000000 T NRLTelemetry::_find(char const*)
+00000000 T NRLTelemetry::_clear()
+00000000 T NRLTelemetry::update()
+00000000 T NRLTelemetry::addData(char const*, char const*)
+00000000 T NRLTelemetry::addData(char const*, float)
+         U NRLComms::sendTelemetryBatch(NRLComms::TelemetryItem const*, unsigned char)
+         U __extendsfdf2
+         U __stack_chk_fail
+         U __stack_chk_guard
+         U memcpy
+         U memset
+         U snprintf
+         U strcmp
+         U strncmp
+         U strncpy
+
+RobotConfig.o:
+         U Serial
+         U Wire
+         U Wire1
+00000000 T nrlBootCount()
+00000000 T nrlLastResetReason()
+00000000 T robotHardwareBegin()
+00000000 T nrlBootloaderRetried()
+00000000 T nrlLastResetReasonName()
+00000000 T nrlLastResetReasonShort()
+00000000 T nrlPrintBootDiagnostics()
+         U Adafruit_NeoPixel::Adafruit_NeoPixel(unsigned short, short, unsigned short)
+         U Adafruit_NeoPixel::~Adafruit_NeoPixel()
+         U Print::print(char const*)
+         U Print::print(unsigned int, int)
+         U Print::println(char const*)
+         U HexaLED::stateUnpaired()
+         U HexaLED::begin()
+         U HexaLED::setOff()
+         U HexaLED::HexaLED(Adafruit_NeoPixel&, unsigned char)
+         U TwoWire::begin(int, int, unsigned int)
+         U HexaOLED::begin()
+         U HexaOLED::HexaOLED(HexaOLEDConfig const&)
+         U SPIClass::~SPIClass()
+         U HexaPower::begin()
+         U HexaPower::HexaPower(HexaPowerConfig const&)
+00000000 W std::_Function_base::~_Function_base()
+00000000 W std::_Function_base::~_Function_base()
+00000000 n std::_Function_base::~_Function_base()
+00000000 B botLed
+00000000 B botOled
+         U esp_reset_reason
+00000000 B gamepad1
+         U gpio_reset_pin
+         U gpio_set_direction
+         U gpio_set_level
+         U memcpy
+00000000 B nrlLedStrip
+         U pinMode
+00000000 B power
+00000000 B userLed
+
+TankDrive.o:
+         U HexaDCMotor::setSpeed(int)
+00000000 B TankDrive::s_registry
+00000000 T TankDrive::_stepToward(float, float, float)
+00000000 T TankDrive::setRampRate(float)
+00000000 T TankDrive::clearRegistry()
+00000000 T TankDrive::stop()
+00000000 T TankDrive::_tick()
+00000000 T TankDrive::drive(float, float)
+00000000 B TankDrive::s_count
+00000000 T TankDrive::stopAll()
+00000000 T TankDrive::tickAll()
+00000000 T TankDrive::setScale(float)
+00000000 T TankDrive::_register()
+00000000 T TankDrive::~TankDrive()
+00000000 T TankDrive::~TankDrive()
+00000000 T TankDrive::getScale() const
+
+--- lib/HexaOLED/lib/xtensa-esp32s3/libHexaOLED_static.a ---
+
+HexaOLED.o:
+         U TwoWire::endTransmission()
+         U TwoWire::beginTransmission(unsigned char)
+         U TwoWire::begin(int, int, unsigned int)
+00000000 W TwoWire::write(int)
+00000000 T HexaOLED::drawCircle(short, short, short, unsigned char)
+00000000 T HexaOLED::fillCircle(short, short, short, unsigned char)
+00000000 T HexaOLED::sh1106_cmd(unsigned char)
+00000000 T HexaOLED::setTextSize(unsigned char)
+00000000 T HexaOLED::clearDisplay()
+00000000 T HexaOLED::displayDirty()
+00000000 T HexaOLED::setTextColor(unsigned char)
+00000000 T HexaOLED::tickRecovery(unsigned int)
+00000000 T HexaOLED::sh1106_cmdList(unsigned char const*, unsigned char)
+00000000 R HexaOLED::SH1106_INIT_CMDS
+00000000 T HexaOLED::begin()
+00000000 T HexaOLED::print(char const*)
+00000000 T HexaOLED::print(float, unsigned char)
+00000000 T HexaOLED::print(int)
+00000000 T HexaOLED::display()
+00000000 T HexaOLED::println(char const*)
+00000000 T HexaOLED::drawChar(short, short, char, unsigned char, unsigned char)
+00000000 T HexaOLED::drawLine(short, short, short, short, unsigned char)
+00000000 T HexaOLED::drawRect(short, short, short, short, unsigned char)
+00000000 T HexaOLED::fillRect(short, short, short, short, unsigned char)
+00000000 T HexaOLED::_sendPage(unsigned char)
+00000000 T HexaOLED::drawPixel(short, short, unsigned char)
+00000000 T HexaOLED::setCursor(short, short)
+00000000 T HexaOLED::HexaOLED(HexaOLEDConfig const&)
+00000000 T HexaOLED::HexaOLED(HexaOLEDConfig const&)
+00000000 T HexaOLED::isReady() const
+         U __extendsfdf2
+         U __stack_chk_fail
+         U __stack_chk_guard
+         U delay
+         U memset
+         U snprintf
+
+--- lib/HexaPower/lib/xtensa-esp32s3/libHexaPower_static.a ---
+
+HexaPower.o:
+         U SPIClass::endTransaction()
+         U SPIClass::beginTransaction(SPISettings)
+         U SPIClass::begin(signed char, signed char, signed char, signed char)
+         U SPIClass::transfer(unsigned char)
+         U SPIClass::SPIClass(unsigned char)
+00000000 T HexaPower::getMainCurrent()
+00000000 T HexaPower::getMotorCurrent()
+00000000 T HexaPower::getServoCurrent()
+00000000 T HexaPower::getBatteryVoltage()
+00000000 T HexaPower::readChannelVoltage(unsigned char)
+00000000 T HexaPower::calibrateCurrentZero()
+00000000 T HexaPower::read()
+00000000 T HexaPower::begin()
+00000000 T HexaPower::rawAmps(unsigned char, float)
+00000000 T HexaPower::readRaw(unsigned char)
+00000000 T HexaPower::HexaPower(HexaPowerConfig const&)
+00000000 T HexaPower::HexaPower(HexaPowerConfig const&)
+00000000 T HexaPower::isBatteryLow() const
+00000000 T HexaPower::getData() const
+00000000 T HexaPower::isReady() const
+         U __divsf3
+         U digitalWrite
+         U memcpy
+         U memset
+         U pinMode
+
+--- lib/HexaServos/lib/xtensa-esp32s3/libHexaServos_static.a ---
+
+HexaDCMotor.o:
+         U Serial
+00000000 T HexaDCMotor::setFlipped(bool)
+00000000 T HexaDCMotor::clearRegistry()
+00000000 T HexaDCMotor::stop()
+00000000 T HexaDCMotor::begin()
+00000000 T HexaDCMotor::stopAll()
+00000000 T HexaDCMotor::setSpeed(int)
+00000000 T HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+00000000 T HexaDCMotor::HexaDCMotor(HexaDCMotorConfig const&)
+         U Print::println(char const*)
+00000000 T HexaDCMotor::isReady() const
+00000000 T HexaDCMotor::getSpeed() const
+         U digitalWrite
+         U gpio_set_drive_capability
+         U ledcAttachPin
+         U ledcDetachPin
+         U ledcSetup
+         U ledcWrite
+         U pinMode
+
+HexaServo.o:
+         U Serial
+         U Print::println(char const*)
+00000000 B HexaServo::s_registry
+00000000 T HexaServo::setPosition(float)
+00000000 T HexaServo::setRampRate(float)
+00000000 T HexaServo::clearRegistry()
+00000000 T HexaServo::writeMicroseconds(unsigned short)
+00000000 T HexaServo::tick(unsigned int)
+00000000 T HexaServo::begin()
+00000000 T HexaServo::attach()
+00000000 T HexaServo::detach()
+00000000 T HexaServo::moveBy(float)
+00000000 B HexaServo::s_count
+00000000 T HexaServo::tickAll(unsigned int)
+00000000 T HexaServo::detachAll()
+00000000 T HexaServo::HexaServo(HexaServoConfig const&)
+00000000 T HexaServo::HexaServo(HexaServoConfig const&)
+00000000 T HexaServo::getMaxAngle() const
+00000000 T HexaServo::getMinAngle() const
+00000000 T HexaServo::getPosition() const
+00000000 T HexaServo::pulseUsToDuty(unsigned short) const
+00000000 T HexaServo::angleToPulseUs(float) const
+00000000 T HexaServo::pulseUsToAngle(unsigned short) const
+00000000 T HexaServo::isReady() const
+         U __divsf3
+         U gpio_reset_pin
+         U gpio_set_direction
+         U gpio_set_drive_capability
+         U gpio_set_level
+         U ledcAttachPin
+         U ledcDetachPin
+         U ledcSetup
+         U ledcWrite
+         U ledc_timer_config
+         U memcpy
+         U millis

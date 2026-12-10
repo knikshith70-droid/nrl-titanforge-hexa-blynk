@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+include/Credentials.h
+*.elf
+*.bin

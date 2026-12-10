@@ -1,0 +1,186 @@
+.gitattributes | text | 6 lines
+.gitignore | text | 41 lines
+ControllerFirmware/README.md | text | 29 lines
+ControllerFirmware/flash-controller.bat | text | 45 lines
+ControllerFirmware/flash-controller.sh | text | 27 lines
+ControllerFirmware/flash_controller.py | text | 311 lines
+ControllerFirmware/prebuilt/build-manifest.json | text | 13 lines
+ControllerFirmware/prebuilt/controller_merged.bin | binary | 1070880 bytes
+README.md | text | 323 lines
+    #include "NRL.h"
+RobotFirmware/.gitignore | text | 5 lines
+RobotFirmware/boards/esp32s3_nrl_robot.json | text | 33 lines
+RobotFirmware/lib/HexaNRL/build-manifest.json | text | 73 lines
+RobotFirmware/lib/HexaNRL/lib/xtensa-esp32s3/libHexaNRL_static.a | binary | 640476 bytes
+RobotFirmware/lib/HexaNRL/library.json | text | 7 lines
+RobotFirmware/lib/HexaNRL/src/BoardPins.h | text | 114 lines
+RobotFirmware/lib/HexaNRL/src/DriveActions.h | text | 125 lines
+    #include "TankDrive.h"
+    #include "NRLAction.h"
+    #include "NRLComms.h"
+    #include "DriveTuning.h"
+    #include <cmath>
+    #include <vector>
+    #include <memory>
+RobotFirmware/lib/HexaNRL/src/DriveTuning.h | text | 53 lines
+RobotFirmware/lib/HexaNRL/src/Gamepad.h | text | 86 lines
+    #include "NRLGamepad.h"
+    #include <functional>
+RobotFirmware/lib/HexaNRL/src/HexaPID.h | text | 104 lines
+    #include <stdint.h>
+RobotFirmware/lib/HexaNRL/src/LineActions.h | text | 376 lines
+    #include "TankDrive.h"
+    #include "DriveActions.h"
+    #include "HexaLineArray.h"
+    #include "HexaPID.h"
+    #include "LineTuning.h"
+    #include "NRLAction.h"
+    #include <functional>
+    #include <vector>
+RobotFirmware/lib/HexaNRL/src/LineTuning.h | text | 189 lines
+    #include <stdint.h>
+    #include "HexaPID.h"
+RobotFirmware/lib/HexaNRL/src/NRL.h | text | 102 lines
+    #include "HexaDCMotor.h"      // DC motor driver
+    #include "HexaServo.h"        // servo driver
+    #include "HexaOLED.h"         // 128×64 OLED display
+    #include "HexaIMU.h"          // LSM6DSOX IMU (accel + gyro + heading)
+    #include "HexaPower.h"        // MCP3008 ADC — battery voltage + ACS712 current
+    #include "HexaLineArray.h"    // 8-channel muxed IR line array + line patterns
+    #include "TankDrive.h"        // differential drive helper
+    #include "DriveTuning.h"      // DriveTuning struct (speed/msPerInch/timeout defaults)
+    #include "DriveActions.h"     // DriveActions — turn(), driveInches(), auto_() chaining
+    #include "HexaPID.h"          // HexaPID — PID controller (line following, holding a heading)
+    #include "LineTuning.h"       // LineTuning struct (follow speed, PID gains, junction/turn timing)
+    #include "LineActions.h"      // LineActions — followToJunction(), right(), uTurn(), auto_() chaining
+    #include "Gamepad.h"          // gamepad1 object
+    #include "BoardPins.h"        // MOTOR_L_DIR, SERVO_1, I2C_SDA … pin constants
+    #include "RobotConfig.h"      // botOled, gamepad1 (framework globals)
+    #include "NRLGamepad.h"       // BTN_X/A/B/Y, BTN_DPAD_*, BTN_RB/LB/LT/RT constants, NRLGamepad raw statics
+    #include "NRLComms.h"         // NRLComms::sendTelemetry("key", value)
+    #include "NRLAction.h"        // instant(), sequential(), parallel(), sleep_ms(), wait_until()
+    #include "NRLOpMode.h"        // NRLOpMode base class, init()/start()/loop()/stop(), runAction()
+    #include "OpModeRegistry.h"   // REGISTER_OPMODE macro
+RobotFirmware/lib/HexaNRL/src/NRLAction.h | text | 56 lines
+    #include <functional>
+    #include <memory>
+    #include <vector>
+    #include <initializer_list>
+RobotFirmware/lib/HexaNRL/src/NRLComms.h | text | 228 lines
+    #include <Arduino.h>
+    #include <WiFi.h>
+    #include <esp_now.h>
+    #include <esp_wifi.h>
+    #include <esp_idf_version.h>
+RobotFirmware/lib/HexaNRL/src/NRLGamepad.h | text | 81 lines
+    #include <stdint.h>
+    #include <freertos/FreeRTOS.h>
+    #include <freertos/task.h>
+RobotFirmware/lib/HexaNRL/src/NRLOpMode.h | text | 173 lines
+    #include "NRLAction.h"
+    #include "NRLTelemetry.h"
+    #include <freertos/FreeRTOS.h>
+    #include <freertos/task.h>
+    #include <vector>
+RobotFirmware/lib/HexaNRL/src/NRLPublic.h | text | 18 lines
+RobotFirmware/lib/HexaNRL/src/NRLTelemetry.h | text | 72 lines
+    #include <Arduino.h>
+    #include "NRLComms.h"   // NRL_TELEM_MAX_ENTRIES, NRL_TELEM_BATCH_MAX
+RobotFirmware/lib/HexaNRL/src/NRLVersion.h | text | 13 lines
+RobotFirmware/lib/HexaNRL/src/OpModeRegistry.h | text | 83 lines
+    #include <vector>
+    #include "NRLOpMode.h"
+RobotFirmware/lib/HexaNRL/src/RobotConfig.h | text | 108 lines
+    #include <Wire.h>
+    #include <Adafruit_NeoPixel.h>
+    #include "HexaOLED.h"
+    #include "HexaIMU.h"
+    #include "Gamepad.h"
+    #include "BoardPins.h"
+    #include "HexaLED.h"
+    #include "HexaPower.h"
+    #include "HexaLineArray.h"
+RobotFirmware/lib/HexaNRL/src/TankDrive.h | text | 87 lines
+    #include "HexaDCMotor.h"
+    #include <algorithm>
+RobotFirmware/lib/HexaNRL/src/examples/ExampleSeq.h | text | 69 lines
+    #include "NRL.h"
+    #include "ExampleSubsystem.h"
+RobotFirmware/lib/HexaNRL/src/examples/ExampleSubsystem.h | text | 41 lines
+    #include "NRL.h"
+RobotFirmware/opmodes/.gitkeep | text | 0 lines
+RobotFirmware/partitions.csv | text | 8 lines
+RobotFirmware/platformio.ini | text | 49 lines
+RobotFirmware/src/RobotMain.ino | text | 24 lines
+    #include <Arduino.h>
+    #include "NRL.h"
+    #include "NRLPublic.h"
+lib/HexaHAL/build-manifest.json | text | 73 lines
+lib/HexaHAL/library.json | text | 15 lines
+lib/HexaHAL/library.properties | text | 9 lines
+lib/HexaIMU/build-manifest.json | text | 73 lines
+lib/HexaIMU/keywords.txt | text | 43 lines
+lib/HexaIMU/lib/xtensa-esp32s3/libHexaIMU_static.a | binary | 11576 bytes
+lib/HexaIMU/library.json | text | 15 lines
+lib/HexaIMU/library.properties | text | 10 lines
+lib/HexaIMU/src/HexaIMU.h | text | 164 lines
+    #include <Arduino.h>
+    #include <Wire.h>
+    #include <Adafruit_LSM6DSOX.h>
+lib/HexaLED/build-manifest.json | text | 73 lines
+lib/HexaLED/lib/xtensa-esp32s3/libHexaLED_static.a | binary | 12552 bytes
+lib/HexaLED/library.json | text | 15 lines
+lib/HexaLED/library.properties | text | 9 lines
+lib/HexaLED/src/HexaLED.h | text | 70 lines
+    #include <Adafruit_NeoPixel.h>
+lib/HexaLineArray/build-manifest.json | text | 73 lines
+lib/HexaLineArray/lib/xtensa-esp32s3/libHexaLineArray_static.a | binary | 36496 bytes
+lib/HexaLineArray/library.json | text | 15 lines
+lib/HexaLineArray/src/HexaLineArray.h | text | 501 lines
+    #include <Arduino.h>
+lib/HexaOLED/build-manifest.json | text | 73 lines
+lib/HexaOLED/keywords.txt | text | 30 lines
+lib/HexaOLED/lib/xtensa-esp32s3/libHexaOLED_static.a | binary | 23038 bytes
+lib/HexaOLED/library.json | text | 15 lines
+lib/HexaOLED/library.properties | text | 9 lines
+lib/HexaOLED/src/HexaFont.h | text | 135 lines
+    #include <Arduino.h>    // for PROGMEM, pgm_read_byte
+lib/HexaOLED/src/HexaOLED.h | text | 214 lines
+    #include <Arduino.h>
+    #include <Wire.h>
+    #include "HexaFont.h"
+lib/HexaPower/build-manifest.json | text | 73 lines
+lib/HexaPower/lib/xtensa-esp32s3/libHexaPower_static.a | binary | 9140 bytes
+lib/HexaPower/library.json | text | 15 lines
+lib/HexaPower/src/HexaPower.h | text | 171 lines
+    #include <Arduino.h>
+    #include <SPI.h>
+lib/HexaServos/build-manifest.json | text | 73 lines
+lib/HexaServos/keywords.txt | text | 30 lines
+lib/HexaServos/lib/xtensa-esp32s3/libHexaServos_static.a | binary | 23362 bytes
+lib/HexaServos/library.json | text | 15 lines
+lib/HexaServos/library.properties | text | 9 lines
+lib/HexaServos/src/HexaDCMotor.h | text | 130 lines
+    #include <Arduino.h>
+lib/HexaServos/src/HexaServo.h | text | 186 lines
+    #include <Arduino.h>
+tools/README.md | text | 103 lines
+tools/blocks-editor/.gitignore | text | 2 lines
+tools/blocks-editor/README.md | text | 121 lines
+tools/blocks-editor/demo.mjs | text | 58 lines
+tools/blocks-editor/examples/StudentTeleOp1.json | text | 140 lines
+tools/blocks-editor/index.html | text | 214 lines
+tools/blocks-editor/nrl-ast.mjs | text | 384 lines
+    #include "NRL.h"
+tools/ensure-python.ps1 | text | 208 lines
+tools/ensure-python.sh | text | 173 lines
+tools/new-nrl-opmode.bat | text | 29 lines
+tools/new-nrl-opmode.sh | text | 19 lines
+tools/new-nrl-project.bat | text | 30 lines
+tools/new-nrl-project.command | text | 13 lines
+tools/new-nrl-project.sh | text | 19 lines
+tools/nrl_new_opmode.py | text | 307 lines
+tools/nrl_new_project.py | text | 1054 lines
+tools/set-competition-channel.py | text | 186 lines
+tools/test_channel_map.py | text | 123 lines
+tools/test_team_number.py | text | 95 lines

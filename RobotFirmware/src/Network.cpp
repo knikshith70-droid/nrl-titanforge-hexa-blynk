@@ -6,6 +6,9 @@
 #include <cstring>
 #include "Shared.h"
 #include "HardwareConfig.h"
+#ifndef CAMERA_HLS_URL
+#define CAMERA_HLS_URL "YOUR_HLS_PLAYLIST_URL"
+#endif
 
 static bool parse(const char* s,int& v,int max) {
     if(!s || !*s) return false;
@@ -19,6 +22,12 @@ BLYNK_CONNECTED() {
     portENTER_CRITICAL(&commandMux); commands.connected(millis()); portEXIT_CRITICAL(&commandMux);
     Blynk.virtualWrite(V6,0);
     Blynk.virtualWrite(V7,"DISARMED - switch ARM on");
+    if (strlen(CAMERA_HLS_URL) > 0 && strcmp(CAMERA_HLS_URL, "YOUR_HLS_PLAYLIST_URL") != 0) {
+        Blynk.setProperty(V8, "url", CAMERA_HLS_URL);
+        Blynk.virtualWrite(V9, "Camera HLS URL configured");
+    } else {
+        Blynk.virtualWrite(V9, "Camera HLS URL not configured");
+    }
 }
 BLYNK_WRITE(V0) {
     int x=0,y=0; auto a=param.begin(); auto end=param.end();

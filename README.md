@@ -27,4 +27,4 @@ Blynk Cloud and phone are not a real-time safety link. Joystick movement expires
 - `lib/`: original SDK headers, manifests and static archives; not rewritten.
 - `docs/`: dashboard, module review, build status and test results.
 - `tests/safety_test.cpp`: host C++ safety/mixer tests.
-- `provenance/`: original ZIP, original README and hashes. Original SHA256: `285a3532dd12b3ac12121df18bfc8473c6b23f89bf3685a5ab83c9c520cd58a7`.
+

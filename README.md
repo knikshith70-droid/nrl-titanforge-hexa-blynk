@@ -1,6 +1,6 @@
 # Titan Forge — HEXA Blynk garbage collection firmware
 
-Independent PlatformIO application for the existing NRL HYPERDRIVE robot. The original uploaded ZIP (commit 9ad203c778e7d8777eb07bffc341bbad62a913a5, SDK 1.5.0) is included unmodified under `provenance/`. This is a new application, not a modification of the original competition project. Original HEXA hardware libraries are included unchanged. Attribution: National Robotics League, Rush / HEXA Robotics and original contributors; see original README License section and library metadata. No new or replacement upstream LICENSE was generated. The supplied ZIP had no standalone LICENSE file. Do not redistribute outside the stated upstream terms without confirming permission.
+Independent PlatformIO application for the existing NRL HYPERDRIVE robot. This is a new application, not a modification of the original competition project. Original HEXA hardware libraries are included unchanged. Attribution: National Robotics League, Rush / HEXA Robotics and original contributors; see original README License section and library metadata. No new or replacement upstream LICENSE was generated. The supplied ZIP had no standalone LICENSE file. Do not redistribute outside the stated upstream terms without confirming permission.
 
 **Status:** host logic tested; ESP32 target build and actual hardware NOT tested. Do not deploy to a powered robot until the following commissioning steps are complete.
 

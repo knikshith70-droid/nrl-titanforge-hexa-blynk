@@ -36,8 +36,8 @@ inline camera_config_t cameraConfig() {
   c.pin_pclk = CAM_PIN_PCLK;
   c.pin_vsync = CAM_PIN_VSYNC;
   c.pin_href = CAM_PIN_HREF;
-  c.pin_sccb_sda = CAM_PIN_SIOD;
-  c.pin_sccb_scl = CAM_PIN_SIOC;
+  c.pin_sscb_sda = CAM_PIN_SIOD;
+  c.pin_sscb_scl = CAM_PIN_SIOC;
   c.pin_pwdn = CAM_PIN_PWDN;
   c.pin_reset = CAM_PIN_RESET;
   c.xclk_freq_hz = 20000000;

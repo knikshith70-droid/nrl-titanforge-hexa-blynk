@@ -28,3 +28,6 @@ Blynk Cloud and phone are not a real-time safety link. Joystick movement expires
 - `docs/`: dashboard, module review, build status and test results.
 - `tests/safety_test.cpp`: host C++ safety/mixer tests.
 
+
+## 4. ESP32-CAM video stream
+The separate ESP32-CAM project and Blynk Video Stream integration are documented in [docs/BLYNK_VIDEO_STREAM.md](docs/BLYNK_VIDEO_STREAM.md). The existing Hexa Commander firmware remains the robot controller; the camera runs separately and the optional HLS bridge supplies the Video Stream widget.
